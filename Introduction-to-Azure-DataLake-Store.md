@@ -3,15 +3,15 @@
 2. Click NEW, click Data + Storage, and then click Azure Data Lake Store. Read the information in the Azure Data Lake Store blade, and then click Create in the bottom left corner of the blade.
 3. In the New Data Lake Store blade, provide the values as follows:
 
-* Name. Enter a unique name for the Data Lake Store account.
-* Subscription. Select the subscription under which you want to create a new Data Lake Store account.
-* Resource Group. Select an existing resource group, or select the Create new option to create one. 
-* Location: Select a location where you want to create the Data Lake Store account.
-* Encryption Settings. There are three options:
+  * Name. Enter a unique name for the Data Lake Store account.
+  * Subscription. Select the subscription under which you want to create a new Data Lake Store account.
+  * Resource Group. Select an existing resource group, or select the Create new option to create one. 
+  * Location: Select a location where you want to create the Data Lake Store account.
+  * Encryption Settings. There are three options:
 
-  + Do not enable encryption.
-  + Use keys managed by Azure Data Lake. if you want Azure Data Lake Store to manage your encryption keys.
-  + Use keys from your own Key Vault. You can select an existing Azure Key Vault or create a new Key Vault. To use the keys from a Key Vault, you must assign permissions for the Azure Data Lake Store account to access the Azure Key Vault. 
+    + Do not enable encryption.
+    + Use keys managed by Azure Data Lake. if you want Azure Data Lake Store to manage your encryption keys.
+    + Use keys from your own Key Vault. You can select an existing Azure Key Vault or create a new Key Vault. To use the keys from a Key Vault, you must assign permissions for the Azure Data Lake Store account to access the Azure Key Vault. 
 
 4. Click OK in the Encryption Settings blade.
 5. Click Create. If you chose to pin the account to the dashboard, you are taken back to the dashboard and you can see the progress of your Data Lake Store account provisioning. Once the Data Lake Store account is provisioned, the account blade shows up.
