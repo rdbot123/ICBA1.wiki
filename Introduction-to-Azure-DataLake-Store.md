@@ -26,8 +26,14 @@ You can create folders under your Data Lake Store account to manage and store da
 10. The newly created folder is listed in the Data Explorer blade. You can create nested folders upto any level.
 
 # Upload data to Azure Data Lake Store account and perform actions against it
+There are different ways to ingest data into a Data Lake Store account. We will explore a few here.
+
+![Ingest data into Data Lake Store](https://docs.microsoft.com/en-us/azure/data-lake-store/media/data-lake-store-data-scenarios/ingest-data.png)
+
+## Portal and Tools
 You can upload your data to an Azure Data Lake Store account directly at the root level or to a folder that you created within the account.
 
 11. From the Data Explorer blade, click Upload.
 12. In the Upload files blade, navigate to the files you want to upload, and then click Add selected files. You can also select more than one file to upload.
 13. Click the ellipsis icon against a file, and from the pop-up menu, click the action you want to perform on the data.
+
